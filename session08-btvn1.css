@@ -1,0 +1,44 @@
+/* reset CSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* container */
+.container {
+  background-color: darkgray;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-content: space-between;
+  gap: 5px;
+}
+
+/* box */
+.container .box {
+  min-height: 50px;
+  background-color: aqua;
+  color: black;
+  text-align: center;
+  line-height: 50px;
+  width: calc(50% - 5px);
+}
+
+/* box-big */
+.container .box-big {
+  min-height: 50px;
+  background-color: aqua;
+  color: black;
+  text-align: center;
+  line-height: 50px;
+  width: 100%;
+}
+
+/* media */
+@media screen and (max-width: 480px) {
+  .container .box {
+    width: 100%;
+  }
+}
